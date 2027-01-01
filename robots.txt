@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avtartrash.github.io/Study-Support-Center/sitemap.xml
