@@ -173,3 +173,16 @@ p, li { text-align: justify; text-justify: inter-word; }
   .academic-support { grid-template-columns: 1fr; gap: 25px; }
   .academic-points { grid-template-columns: 1fr; }
 }
+
+
+/* Final typography override: justify all descriptive copy on every page */
+body p:not(.eyebrow):not(.hero-note):not(.service-note),
+body li,
+body .programme-item span,
+body .academic-points span,
+body .student-list small {
+  text-align: justify !important;
+  text-align-last: auto;
+  text-justify: inter-word;
+  hyphens: auto;
+}
